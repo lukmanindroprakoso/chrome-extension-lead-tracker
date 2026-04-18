@@ -1,0 +1,19 @@
+{
+  "name": "chrome-extension-lead-tracker",
+  "version": "1.0.0",
+  "description": "Install the dependencies and run the project ``` npm install npm start ```",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
