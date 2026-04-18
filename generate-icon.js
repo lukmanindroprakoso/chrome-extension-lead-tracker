@@ -16,7 +16,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
 
 async function run() {
   const buf = Buffer.from(svg);
-  for (const size of [16, 48, 128]) {
+  for (const size of [16, 32, 48, 128]) {
     await sharp(buf).resize(size, size).png().toFile(`icon${size}.png`);
     console.log(`Generated icon${size}.png`);
   }
