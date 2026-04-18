@@ -47,7 +47,7 @@ This project started as a plain Scrimba exercise. I used [Claude Code](https://c
 
 ### What the AI helped with
 
-**Design brainstorming** — I described wanting to personalize the extension, and Claude walked me through choices one at a time: visual style (I picked *Warm & Personal*), extension name (*Link Stash*), and icon concept (📦 box/stash). It showed live mockups in a browser companion so I could see options before deciding.
+**Design brainstorming** — I described wanting to personalize the extension, and Claude walked me through choices one at a time: visual style (I picked _Warm & Personal_), extension name (_Link Stash_), and icon concept (📦 box/stash). It showed live mockups in a browser companion so I could see options before deciding.
 
 **Implementation planning** — Once the design was locked in, Claude produced a detailed step-by-step implementation plan covering every file change, exact CSS values, and the reasoning behind each decision (e.g. why a `<span>` wrapper is needed inside `<a>` for ellipsis truncation to work in a flex layout).
 
@@ -56,7 +56,7 @@ This project started as a plain Scrimba exercise. I used [Claude Code](https://c
 ### What I made the decisions on
 
 - The overall direction: visual-only, no new features
-- The aesthetic: warm and personal, not dark/minimal or bold/modern
+- The aesthetic: warm and personal
 - The name: "Link Stash"
 - The icon: box/stash metaphor
 
