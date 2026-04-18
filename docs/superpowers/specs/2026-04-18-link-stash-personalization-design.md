@@ -77,13 +77,26 @@ Transform the Scrimba "Lead Tracker" Chrome extension into a personalized tool c
 
 ---
 
+## Icon
+
+A custom PNG icon generated at 16×16, 48×48, and 128×128px.
+
+**Design:** Amber gradient background (`#f0c080` → `#c07040`), white box with lid + ribbon detail (ribbon fill `#e8a050`), 🔗 symbol on the box face. Rounded corners scaled per size.
+
+Generated via a Node.js script using the `canvas` package, producing three PNG files. Manifest updated to reference all three sizes.
+
+---
+
 ## Files Changed
 
 | File | Change |
 |---|---|
-| `manifest.json` | `"name"` updated from `"Leads tracker"` to `"Link Stash"` |
+| `manifest.json` | `"name"` → `"Link Stash"`, `"icons"` + `"default_icon"` updated to reference all three sizes |
 | `index.html` | New semantic structure — header, input, buttons, list |
 | `index.css` | Full rewrite to warm palette, new component styles |
+| `icon16.png` | New — generated toolbar icon |
+| `icon48.png` | New — generated extensions-page icon |
+| `icon128.png` | New — generated install/store icon |
 
 `index.js` is **not changed**.
 
@@ -93,5 +106,4 @@ Transform the Scrimba "Lead Tracker" Chrome extension into a personalized tool c
 
 - Per-item delete buttons (deferred — would require JS changes)
 - Link count badge
-- Custom extension icon
 - Any new functionality
