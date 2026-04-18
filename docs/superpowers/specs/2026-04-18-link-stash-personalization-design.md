@@ -98,7 +98,7 @@ Generated via a Node.js script using the `canvas` package, producing three PNG f
 | `icon48.png` | New — generated extensions-page icon |
 | `icon128.png` | New — generated install/store icon |
 
-`index.js` is **not changed**.
+| `index.js` | `render()` only: wrap URL text in `<span>` (required for `text-overflow: ellipsis` inside flex card layout) |
 
 ---
 
